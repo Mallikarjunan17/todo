@@ -1,0 +1,17 @@
+env/
+__pycache__/
+*.py[cod]
+db.sqlite3
+*.sqlite3
+
+.vscode/
+.idea/
+
+.DS_Store
+
+media/
+staticfiles/
+
+*.log
+
+.env
